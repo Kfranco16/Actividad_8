@@ -10,6 +10,19 @@ const getAllAutores = async (req, res, next) => {
   }
 };
 
+const getAutorById = async (req, res, next) => {
+  try {
+    const { id } = req.params;
+    const autor = await AutorModel.getById(id);
+    if (!autor) {
+      return res.status(404).json({ message: "Autor no encontrado" });
+    }
+    res.json(autor);
+  } catch (error) {
+    next(error);
+  }
+};
+
 const createAutor = async (req, res, next) => {
   try {
     // Validamos que vengan los datos mínimos
@@ -37,4 +50,5 @@ const createAutor = async (req, res, next) => {
 export default {
   getAllAutores,
   createAutor,
+  getAutorById,
 };

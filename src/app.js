@@ -1,7 +1,9 @@
 // Creation and configuration of the Express APP
 import express from "express";
-import apiRoutes from "./routes/autores.routes.js";
+import apiRoutes from "./routes/api.routes.js";
+
 const app = express();
+
 app.use(express.json());
 
 // Middleware
@@ -13,7 +15,7 @@ app.use((req, res, next) => {
 
 // Route configuration
 
-app.use("/api/autores", apiRoutes);
+app.use("/api", apiRoutes);
 
 // 404 handler
 app.use((req, res, next) => {

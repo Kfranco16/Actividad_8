@@ -25,7 +25,7 @@ const getById = async (req, res, next) => {
   }
 };
 
-// Maneja POST /api/posts (Criterio 4)
+// Maneja POST /api/posts
 const createPost = async (req, res, next) => {
   try {
     const { titulo, descripcion, categoria, autor_id } = req.body;
@@ -52,7 +52,7 @@ const createPost = async (req, res, next) => {
   }
 };
 
-// Maneja GET /api/posts/autor/:autorId (Criterio 6)
+// Maneja GET /api/posts/autor/:autorId
 const getPostsByAuthor = async (req, res, next) => {
   try {
     const { autorId } = req.params; // Capturamos el ID de la URL

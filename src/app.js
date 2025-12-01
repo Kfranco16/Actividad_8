@@ -9,7 +9,7 @@ app.use(express.json());
 // Middleware
 app.use((req, res, next) => {
   console.log("Pasa por el middleware");
-  req.mensaje = "Este es mi maravilloso mensaje";
+
   next();
 });
 

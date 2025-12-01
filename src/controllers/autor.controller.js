@@ -35,7 +35,7 @@ const createAutor = async (req, res, next) => {
 
     const newAutorId = await AutorModel.create({ nombre, email, imagen });
 
-    // Devolvemos el autor creado (opcionalmente podrías buscarlo por ID para devolverlo completo)
+    // Devolvemos el autor creado
     res.status(201).json({
       id: newAutorId,
       nombre,

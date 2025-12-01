@@ -1,0 +1,25 @@
+@URL_LOCAL = http://localhost:3000/api
+@URL = {{URL_LOCAL}}
+
+POST {{URL}}/posts
+Content-Type: application/json
+
+{
+  "titulo": "intento nuevo",
+  "descripcion": "Contenido generado desde Express.",
+  "categoria": "ciencia",
+  "autor_id": 100
+}
+
+###
+
+GET {{URL}}/posts
+
+###
+GET {{URL}}/posts/5
+
+
+###
+GET {{URL}}/posts/autor/1
+
+###

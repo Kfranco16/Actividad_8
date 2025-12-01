@@ -5,7 +5,7 @@ GET {{URL}}/autores
 
 ###
 
-GET {{URL}}/autores/5
+GET {{URL}}/autores/4
 
 
 ###
@@ -14,8 +14,9 @@ POST {{URL}}/autores
 Content-Type: application/json
 
 {
-  "nombre": "jhoana tovar",
-  "email": "jhoana@test.com",
-  "imagen": "nana.jpg"
+  "nombre": "hector lavoe",
+  "email": "hector@test.com",
+  "imagen": "hector.jpg"
 }
+
 
